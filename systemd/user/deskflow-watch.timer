@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Deskflow monitor & self-heal every 2 minutes
+
+[Timer]
+OnBootSec=45s
+OnUnitActiveSec=2min
+Unit=deskflow-watch.service
+
+[Install]
+WantedBy=timers.target

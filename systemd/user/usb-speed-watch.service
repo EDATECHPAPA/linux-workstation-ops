@@ -1,0 +1,6 @@
+[Unit]
+Description=Check external USB disks for USB 2.0 speed drop or read-only mounts
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/usb-speed-watch.sh

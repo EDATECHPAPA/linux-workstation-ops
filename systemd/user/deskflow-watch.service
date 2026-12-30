@@ -1,0 +1,6 @@
+[Unit]
+Description=Monitor and self-heal Deskflow server and peer client connection
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/deskflow-watch.sh

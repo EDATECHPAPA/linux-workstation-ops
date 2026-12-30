@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Deskflow
+Comment=Share mouse and keyboard between computers
+Exec=/usr/bin/flatpak run --branch=stable --arch=x86_64 org.deskflow.deskflow
+Icon=org.deskflow.deskflow
+Terminal=false
+Categories=Utility;
+X-GNOME-Autostart-enabled=true

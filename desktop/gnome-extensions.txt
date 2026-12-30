@@ -1,0 +1,18 @@
+# Enabled GNOME Shell extensions (Ubuntu / GNOME 50 reference list)
+# Install via Extension Manager or https://extensions.gnome.org/
+# Enable via: gnome-extensions enable <uuid>
+
+ding@rastersoft.com
+kimpanel@kde.org
+dash-to-panel@jderose9.github.com
+gsconnect@andyholmes.github.io
+clipboard-indicator@tudmotu.com
+custom-hot-corners-extended@G-dH.github.com
+monitor@astraext.github.io
+caffeine@patapon.info
+quick-settings-audio-panel@rayzeq.github.io
+Bluetooth-Battery-Meter@maniacx.github.io
+blur-my-shell@aunetx
+tilingshell@ferrarodomenico.com
+weatheroclock@CleoMenezesJr.github.io
+allowlockedremotedesktop@kamens.us

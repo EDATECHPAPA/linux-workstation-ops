@@ -1,0 +1,17 @@
+[Unit]
+Description=Reverse SSH tunnel: expose local proxy port on a remote host
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Environment=TUNNEL_REMOTE_HOST=peer-host
+Environment=TUNNEL_LOCAL_PORT=7897
+Environment=TUNNEL_REMOTE_PORT=7897
+Environment=TUNNEL_SSH_KEY=%h/.ssh/id_ed25519
+EnvironmentFile=-%h/.config/linux-workstation-ops/config.env
+ExecStart=/usr/bin/ssh -NT -o BatchMode=yes -o ExitOnForwardFailure=yes -o ServerAliveInterval=30 -o ServerAliveCountMax=3 -i ${TUNNEL_SSH_KEY} -R 127.0.0.1:${TUNNEL_REMOTE_PORT}:127.0.0.1:${TUNNEL_LOCAL_PORT} ${TUNNEL_REMOTE_HOST}
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

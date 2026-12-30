@@ -1,0 +1,19 @@
+# Local environment config (never commit real hostnames/IPs/ports)
+config.env
+.env
+.env.*
+!.env.example
+!config.env.example
+
+# Sensitive credentials, licenses, logs
+*.key
+*.pem
+*.lic
+*.dat
+*.log
+*.bak
+
+# OS / Python artifacts
+.DS_Store
+__pycache__/
+*.pyc

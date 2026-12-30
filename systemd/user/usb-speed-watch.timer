@@ -1,0 +1,10 @@
+[Unit]
+Description=Run USB speed & read-only watch every 2 minutes
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=2min
+Unit=usb-speed-watch.service
+
+[Install]
+WantedBy=timers.target
